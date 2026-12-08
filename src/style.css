@@ -1,0 +1,291 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: 'Inter', sans-serif;
+  color: #f5f7fb;
+  background: #080d16;
+  font-synthesis: none;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #080d16;
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.topbar {
+  height: 76px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #202a3a;
+  background: #0b111d;
+}
+
+.topbar h1 {
+  font-size: 21px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.topbar h1 span,
+.welcome h2 span {
+  color: #38a5ff;
+}
+
+.jarvis-status {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #aab7c9;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: #31d69b;
+  box-shadow: 0 0 12px #31d69b;
+}
+
+.dashboard {
+  width: min(1100px, 88%);
+  margin: auto;
+  padding: 55px 0;
+}
+
+.eyebrow {
+  color: #66819f;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.welcome {
+  margin-bottom: 38px;
+}
+
+.welcome h2 {
+  margin: 12px 0;
+  font-size: clamp(36px, 7vw, 62px);
+  font-weight: 900;
+  letter-spacing: -3px;
+}
+
+.welcome > p:last-child {
+  color: #8795a9;
+  font-size: 14px;
+}
+
+.jarvis-card {
+  position: relative;
+  padding: 30px;
+  margin-bottom: 48px;
+  overflow: hidden;
+  border: 1px solid #263e5c;
+  border-radius: 15px;
+  background: linear-gradient(120deg, #14243a, #0d1422 75%);
+}
+
+.jarvis-card h2 {
+  margin: 10px 0;
+  font-size: 30px;
+}
+
+.jarvis-card p:not(.eyebrow) {
+  max-width: 450px;
+  color: #9baabe;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.jarvis-icon {
+  position: absolute;
+  top: 25px;
+  right: 35px;
+  display: grid;
+  place-items: center;
+  width: 75px;
+  height: 75px;
+  border: 1px solid #398dd0;
+  border-radius: 18px;
+  color: #56b5ff;
+  font-size: 40px;
+  font-weight: 900;
+  background: #152c45;
+}
+
+.primary-button {
+  padding: 13px 18px;
+  border: 0;
+  border-radius: 7px;
+  background: #258ce0;
+  color: white;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: .5px;
+}
+
+.primary-button:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.section-heading h2 {
+  margin: 8px 0;
+  font-size: 26px;
+}
+
+.league-count {
+  color: #63b5f6;
+  font-size: 10px;
+  font-weight: 900;
+}
+
+.add-league {
+  display: flex;
+  gap: 10px;
+}
+
+.add-league input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #29364a;
+  border-radius: 7px;
+  outline: none;
+  background: #111a29;
+  color: white;
+  font-size: 13px;
+}
+
+.add-league input:focus {
+  border-color: #258ce0;
+}
+
+.empty-state {
+  margin-top: 20px;
+  padding: 45px 20px;
+  border: 1px dashed #2b394d;
+  border-radius: 12px;
+  text-align: center;
+  background: #0d1420;
+}
+
+.empty-state h3 {
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.empty-state p {
+  color: #7d8ca1;
+  font-size: 12px;
+}
+
+.league-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.league-card {
+  padding: 22px;
+  border: 1px solid #26364c;
+  border-radius: 12px;
+  background: #111a29;
+}
+
+.league-card h3 {
+  font-size: 18px;
+}
+
+.league-card p:not(.eyebrow) {
+  color: #91a0b4;
+  font-size: 12px;
+}
+
+.connected {
+  display: inline-block;
+  margin-top: 12px;
+  color: #35d69a;
+  font-size: 10px;
+  font-weight: 900;
+}
+
+.error {
+  color: #ff7373;
+  font-size: 12px;
+}
+
+footer {
+  padding: 25px;
+  border-top: 1px solid #202a3a;
+  color: #718096;
+  text-align: center;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+footer span {
+  color: #38a5ff;
+}
+
+@media (max-width: 600px) {
+  .topbar {
+    padding: 0 5%;
+  }
+
+  .dashboard {
+    width: 90%;
+    padding-top: 38px;
+  }
+
+  .jarvis-card {
+    padding: 22px;
+  }
+
+  .jarvis-icon {
+    width: 48px;
+    height: 48px;
+    right: 18px;
+    font-size: 25px;
+  }
+
+  .add-league {
+    flex-direction: column;
+  }
+
+  .add-league button {
+    min-height: 44px;
+  }
+}
